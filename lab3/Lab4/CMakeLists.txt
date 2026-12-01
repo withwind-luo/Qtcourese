@@ -28,6 +28,7 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         doctorview.h doctorview.cpp doctorview.ui
         departmentview.h departmentview.cpp departmentview.ui
         patienteditview.h patienteditview.cpp patienteditview.ui
+        patientview.h patientview.cpp patientview.ui
 
 
     )

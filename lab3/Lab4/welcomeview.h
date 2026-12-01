@@ -15,6 +15,18 @@ public:
     explicit WelcomeView(QWidget *parent = nullptr);
     ~WelcomeView();
 
+signals:
+    void goDepartmentView();
+    void goDoctorView();
+    void goPatientView();
+
+private slots:
+    void on_btnDepartment_clicked();
+
+    void on_btnDoctor_clicked();
+
+    void on_btnPatient_clicked();
+
 private:
     Ui::WelcomeView *ui;
 };
