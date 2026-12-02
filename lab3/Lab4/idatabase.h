@@ -10,6 +10,9 @@ class IDatabase : public QObject
 {
     Q_OBJECT
 public:
+    QSqlTableModel *patientTabModel;         //数据模型
+    QItemSelectionModel *thePatientSelection; //选择模型
+
     static IDatabase &getInstance()
     {
         static IDatabase instance;
@@ -17,6 +20,12 @@ public:
     }
 
     QString userLogin(QString userName, QString password);
+    bool initPatientModel();
+    bool searchPatient(QString filter);
+    void deleteCurrentPatient();
+    bool submitPatientEdit();
+    void revertPatientEdit();
+    int addNewPatient();
 
 private:
     explicit IDatabase(QObject *parent = nullptr);
@@ -28,8 +37,7 @@ private:
     void initDatabase();
 
 signals:
-    QSqlTableModel *patientTabModel;         //数据模型
-    QItemSelectionModel *thePatientSelection; //选择模型
+
 
 };
 

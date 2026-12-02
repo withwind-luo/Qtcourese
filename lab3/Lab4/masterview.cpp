@@ -52,11 +52,12 @@ void MasterView::goDepartmentView()
     pushWidgetToStackView(departmentView);
 }
 
-void MasterView::goPatientEditView()
+void MasterView::goPatientEditView(int rowNo)
 {
-    patientEditView = new PatientEditView(this);
+    patientEditView = new PatientEditView(this, rowNo);
 
     pushWidgetToStackView(patientEditView);
+    connect(patientEditView,&PatientEditView::goPreviousView,this,&MasterView::goPreviousView);
 }
 
 void MasterView::goPatientView()

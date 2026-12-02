@@ -16,12 +16,16 @@ public:
     ~PatientView();
 
 signals:
-    void goPatientEditView();
+    void goPatientEditView(int inx);
 
 private slots:
     void on_btnSearch_clicked();
 
     void on_btnAdd_clicked();
+
+    void on_btnDelete_clicked();
+
+    void on_btnEdit_clicked();
 
 private:
     Ui::PatientView *ui;
