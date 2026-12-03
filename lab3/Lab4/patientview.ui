@@ -17,12 +17,20 @@
    <item>
     <layout class="QHBoxLayout" name="horizontalLayout">
      <item>
-      <widget class="QLineEdit" name="txtSearch"/>
+      <widget class="QLineEdit" name="txtSearch">
+       <property name="placeholderText">
+        <string>输入患者姓名搜索...</string>
+       </property>
+      </widget>
      </item>
      <item>
       <widget class="QPushButton" name="btnSearch">
        <property name="text">
         <string>查找</string>
+       </property>
+       <property name="icon">
+        <iconset resource="image/image.qrc">
+         <normaloff>:/icons/search.svg</normaloff>:/icons/search.svg</iconset>
        </property>
       </widget>
      </item>
@@ -31,6 +39,13 @@
        <property name="text">
         <string>添加</string>
        </property>
+       <property name="icon">
+        <iconset resource="image/image.qrc">
+         <normaloff>:/icons/add.svg</normaloff>:/icons/add.svg</iconset>
+       </property>
+       <property name="variant" stdset="0">
+        <string>primary</string>
+       </property>
       </widget>
      </item>
      <item>
@@ -38,12 +53,23 @@
        <property name="text">
         <string>删除</string>
        </property>
+       <property name="icon">
+        <iconset resource="image/image.qrc">
+         <normaloff>:/icons/delete.svg</normaloff>:/icons/delete.svg</iconset>
+       </property>
+       <property name="variant" stdset="0">
+        <string>danger</string>
+       </property>
       </widget>
      </item>
      <item>
       <widget class="QPushButton" name="btnEdit">
        <property name="text">
         <string>修改</string>
+       </property>
+       <property name="icon">
+        <iconset resource="image/image.qrc">
+         <normaloff>:/icons/edit.svg</normaloff>:/icons/edit.svg</iconset>
        </property>
       </widget>
      </item>
@@ -54,6 +80,8 @@
    </item>
   </layout>
  </widget>
- <resources/>
+ <resources>
+  <include location="image/image.qrc"/>
+ </resources>
  <connections/>
 </ui>

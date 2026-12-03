@@ -25,6 +25,10 @@ PatientEditView::PatientEditView(QWidget *parent, int index)
     dataMapper->addMapping(ui->dbCreatedTimestamp, tabModel->fieldIndex("CREATEDTIMESTAMP"));
 
     dataMapper->setCurrentIndex(index);
+
+    // 患者 ID 和创建时间由系统自动生成，不允许用户修改
+    ui->dbEditID->setReadOnly(true);
+    ui->dbCreatedTimestamp->setReadOnly(true);
 }
 
 PatientEditView::~PatientEditView()

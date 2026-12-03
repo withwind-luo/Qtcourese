@@ -1,6 +1,7 @@
 #include "idatabase.h"
 #include <QCoreApplication>
 #include <QDebug>
+#include <QUuid>
 
 void IDatabase::initDatabase()
 {
@@ -60,6 +61,12 @@ int IDatabase::addNewPatient()
 {
     patientTabModel->insertRow(patientTabModel->rowCount()); //在末尾添加一个记录
     QModelIndex curIndex = patientTabModel->index(patientTabModel->rowCount() - 1, 1); //创建最后一行的ModelIndex
+    int curRecNo = curIndex.row();
+    QSqlRecord curRec = patientTabModel->record(curRecNo); // 获取当前记录
+    curRec.setValue("CREATEDTIMESTAMP", QDateTime::currentDateTime().toString("yyyy-MM-dd"));
+    curRec.setValue("ID", QUuid::createUuid().toString(QUuid::WithoutBraces));
+    patientTabModel->setRecord(curRecNo, curRec);
+
     return curIndex.row();
 }
 

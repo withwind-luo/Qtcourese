@@ -80,10 +80,21 @@
         </widget>
        </item>
        <item row="0" column="1">
-        <widget class="QLineEdit" name="inputUserName"/>
+        <widget class="QLineEdit" name="inputUserName">
+         <property name="placeholderText">
+          <string>请输入用户名</string>
+         </property>
+        </widget>
        </item>
        <item row="1" column="1">
-        <widget class="QLineEdit" name="inputUserPassword"/>
+        <widget class="QLineEdit" name="inputUserPassword">
+         <property name="echoMode">
+          <enum>QLineEdit::EchoMode::Password</enum>
+         </property>
+         <property name="placeholderText">
+          <string>请输入密码</string>
+         </property>
+        </widget>
        </item>
        <item row="1" column="0">
         <widget class="QLabel" name="label_3">
@@ -144,12 +155,23 @@
          <property name="text">
           <string>注册</string>
          </property>
+         <property name="icon">
+          <iconset resource="image/image.qrc">
+           <normaloff>:/icons/person_add.svg</normaloff>:/icons/person_add.svg</iconset>
+         </property>
         </widget>
        </item>
        <item>
         <widget class="QPushButton" name="btnSignIn">
          <property name="text">
           <string>登录</string>
+         </property>
+         <property name="icon">
+          <iconset resource="image/image.qrc">
+           <normaloff>:/icons/login.svg</normaloff>:/icons/login.svg</iconset>
+         </property>
+         <property name="variant" stdset="0">
+          <string>primary</string>
          </property>
         </widget>
        </item>
@@ -185,6 +207,8 @@
    </item>
   </layout>
  </widget>
- <resources/>
+ <resources>
+  <include location="image/image.qrc"/>
+ </resources>
  <connections/>
 </ui>

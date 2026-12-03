@@ -11,7 +11,11 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>MasterView</string>
+   <string>医疗诊断系统</string>
+  </property>
+  <property name="windowIcon">
+   <iconset resource="image/image.qrc">
+    <normaloff>:/icons/local_hospital.svg</normaloff>:/icons/local_hospital.svg</iconset>
   </property>
   <layout class="QVBoxLayout" name="verticalLayout">
    <item>
@@ -20,6 +24,10 @@
       <widget class="QPushButton" name="btnBack">
        <property name="text">
         <string>返回</string>
+       </property>
+       <property name="icon">
+        <iconset resource="image/image.qrc">
+         <normaloff>:/icons/arrow_back.svg</normaloff>:/icons/arrow_back.svg</iconset>
        </property>
       </widget>
      </item>
@@ -61,6 +69,10 @@
        <property name="text">
         <string>注销</string>
        </property>
+       <property name="icon">
+        <iconset resource="image/image.qrc">
+         <normaloff>:/icons/logout.svg</normaloff>:/icons/logout.svg</iconset>
+       </property>
       </widget>
      </item>
     </layout>
@@ -70,6 +82,8 @@
    </item>
   </layout>
  </widget>
- <resources/>
+ <resources>
+  <include location="image/image.qrc"/>
+ </resources>
  <connections/>
 </ui>
