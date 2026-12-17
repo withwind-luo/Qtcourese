@@ -17,7 +17,7 @@
    <string notr="true">QMainWindow, QWidget#centralwidget {
     background-color: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #F8FAFC, stop:1 #EEF2FF);
     color: #1E293B;
-    font-family: "Microsoft YaHei UI", "Segoe UI", sans-serif;
+    font-family: &quot;Microsoft YaHei UI&quot;, &quot;Segoe UI&quot;, sans-serif;
     font-size: 13px;
 }
 
@@ -47,7 +47,7 @@ QPlainTextEdit#plainTextEdit {
     border: 1px solid #1E293B;
     border-radius: 8px;
     padding: 8px;
-    font-family: "Consolas", "Cascadia Mono", "Microsoft YaHei UI", monospace;
+    font-family: &quot;Consolas&quot;, &quot;Cascadia Mono&quot;, &quot;Microsoft YaHei UI&quot;, monospace;
     font-size: 12px;
     selection-background-color: #4F46E5;
     selection-color: #FFFFFF;
@@ -113,7 +113,7 @@ QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
       </property>
       <layout class="QVBoxLayout" name="verticalLayout">
        <item>
-        <widget class="QPlainTextEdit" name="plainTextEdit"/>
+        <widget class="QPlainTextEdit" name="logEditor"/>
        </item>
        <item>
         <layout class="QHBoxLayout" name="horizontalLayout">
