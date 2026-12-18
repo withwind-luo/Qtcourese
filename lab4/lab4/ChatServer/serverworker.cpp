@@ -8,6 +8,8 @@ ServerWorker::ServerWorker(QObject *parent)
 {
     m_serverSocket = new QTcpSocket(this);
     connect(m_serverSocket, &QTcpSocket::readyRead, this, &ServerWorker::onReadyRead);
+    connect(m_serverSocket, &QTcpSocket::disconnected, this, &ServerWorker::disconnectedFromClient);
+
 }
 
 bool ServerWorker::setSocketDescriptor(qintptr socketDescriptor)
@@ -80,7 +82,7 @@ void ServerWorker::sendJson(const QJsonObject &json)
     emit logMessage(QLatin1String("Sending to \"") + userName() + QLatin1String("\" - ") +
                     QString::fromUtf8(jsonData));
     QDataStream socketStream(m_serverSocket);
-    socketStream.setVersion(QDataStream::Qt_5_7);
+    socketStream.setVersion(QDataStream::Qt_5_12);
     socketStream << jsonData;
 
 }
